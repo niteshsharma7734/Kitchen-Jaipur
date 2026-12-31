@@ -1,0 +1,671 @@
+{
+  "version": "v1-1798742879224",
+  "admin": {
+    "username": "admin",
+    "passwordHash": "1f95f5efb80a894d04f481710dfc3522:7ad1329cf1922c79526e11c9e262afeea6291e4becef3361ed3bb943915307e8e7e7021421a874006e85538e9868400208f9252433ebf04b49d945031901f0d3",
+    "sessionSecret": "1b7999875f8135ca53eae93413088fa92ecf63276c57528c9555a7b7066c97da"
+  },
+  "categories": [
+    "Macaroni",
+    "Momos",
+    "Mains",
+    "Drinks",
+    "Fries",
+    "Dips"
+  ],
+  "items": [
+    {
+      "id": 0,
+      "name": "Tikka Macaroni",
+      "price": 399,
+      "desc": "Macaroni with a spiced tikka twist.",
+      "group": "Macaroni",
+      "source": "",
+      "note": "Sample promotional price — update anytime in Admin.",
+      "boardPrice": 349,
+      "image": "/real/0.webp",
+      "featured": true,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 1,
+      "name": "Achari Macaroni",
+      "price": 349,
+      "desc": "A tangy, pickle-spiced take on macaroni.",
+      "group": "Macaroni",
+      "source": "",
+      "note": "Estimated price from the sample menu board.",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 2,
+      "name": "Malai Botti Macaroni",
+      "price": 549,
+      "desc": "Creamy malai botti meets macaroni.",
+      "group": "Macaroni",
+      "source": "",
+      "note": "Sample promotional price — update anytime in Admin.",
+      "boardPrice": 399,
+      "image": "/real/2.webp",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 3,
+      "name": "Fajita Macaroni",
+      "price": 449,
+      "desc": "A fajita-style macaroni bowl.",
+      "group": "Macaroni",
+      "source": "",
+      "note": "Sample promotional price — update anytime in Admin.",
+      "image": "/real/3.webp",
+      "featured": true,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 4,
+      "name": "Chicken Chow Mein",
+      "price": 749,
+      "desc": "Stir-fried noodles with chicken.",
+      "group": "Mains",
+      "source": "",
+      "note": "Sample promotional price — update anytime in Admin.",
+      "boardPrice": 499,
+      "image": "/real/4.webp",
+      "featured": true,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 5,
+      "name": "Chicken Fried Momos",
+      "price": 549,
+      "desc": "Six pieces with dip and chilli oil.",
+      "group": "Momos",
+      "source": "",
+      "note": "Six-piece fried dumpling plate with dip.",
+      "image": "/real/5.webp",
+      "featured": true,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 6,
+      "name": "Red Sauce Macaroni",
+      "price": 449,
+      "desc": "Macaroni tossed in red sauce.",
+      "group": "Macaroni",
+      "source": "",
+      "note": "Estimated price from the sample menu board.",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 7,
+      "name": "White Sauce Macaroni",
+      "price": 449,
+      "desc": "A creamy white sauce pasta bowl.",
+      "group": "Macaroni",
+      "source": "",
+      "note": "Estimated price from the sample menu board.",
+      "image": "/real/7.webp",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 8,
+      "name": "Vegetable Macaroni",
+      "price": 249,
+      "desc": "Macaroni with mixed vegetables.",
+      "group": "Macaroni",
+      "source": "",
+      "note": "Estimated price from the sample menu board.",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 9,
+      "name": "Macaroni Salad",
+      "price": 299,
+      "desc": "The stall’s salad-style macaroni.",
+      "group": "Macaroni",
+      "source": "",
+      "note": "Estimated price from the sample menu board.",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 10,
+      "name": "Chicken Lasagna",
+      "price": 999,
+      "desc": "Layered pasta with a chicken filling.",
+      "group": "Mains",
+      "source": "",
+      "note": "Estimated price from the sample menu board.",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 11,
+      "name": "Vegetable Momos",
+      "price": 0,
+      "desc": "Vegetable dumplings. Ask if available today.",
+      "group": "Momos",
+      "source": "",
+      "note": "Ask the stall for today’s price.",
+      "image": "/real/11.webp",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 12,
+      "name": "Cold Drink · 500 ml",
+      "price": 69,
+      "desc": "Ask which flavours are available.",
+      "group": "Drinks",
+      "source": "",
+      "note": "Estimated price from the sample menu board.",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 13,
+      "name": "Tandoori Macaroni",
+      "price": 0,
+      "desc": "Chicken and vegetables.",
+      "group": "Macaroni",
+      "source": "",
+      "note": "Ask the stall for today’s price.",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 14,
+      "name": "Chicken Spaghetti",
+      "price": 0,
+      "desc": "Chicken, vegetables and corn.",
+      "group": "Mains",
+      "source": "",
+      "note": "Ask the stall for today’s price.",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 15,
+      "name": "Alfredo Pasta",
+      "price": 0,
+      "desc": "Grilled chicken, cheese and mushrooms.",
+      "group": "Mains",
+      "source": "",
+      "note": "Ask the stall for today’s price.",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 16,
+      "name": "Plain Fries",
+      "price": 0,
+      "desc": "A side of plain fries.",
+      "group": "Fries",
+      "source": "",
+      "note": "Ask the stall for today’s price.",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 17,
+      "name": "Mayo Fries",
+      "price": 0,
+      "desc": "Fries topped with mayo.",
+      "group": "Fries",
+      "source": "",
+      "note": "Ask the stall for today’s price.",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 18,
+      "name": "Chilli Fries",
+      "price": 0,
+      "desc": "Fries with chilli.",
+      "group": "Fries",
+      "source": "",
+      "note": "Ask the stall for today’s price.",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 19,
+      "name": "AK’s Special Fries",
+      "price": 0,
+      "desc": "Ask about today’s toppings.",
+      "group": "Fries",
+      "source": "",
+      "note": "Ask the stall for today’s price.",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 20,
+      "name": "Honey Mustard Sauce",
+      "price": 0,
+      "desc": "Honey mustard dip.",
+      "group": "Dips",
+      "source": "",
+      "note": "Ask the stall for today’s price.",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 21,
+      "name": "Garlic Mayo Sauce",
+      "price": 0,
+      "desc": "Garlic mayonnaise dip.",
+      "group": "Dips",
+      "source": "",
+      "note": "Ask the stall for today’s price.",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 22,
+      "name": "Fire Sauce",
+      "price": 0,
+      "desc": "Ask about the spice level.",
+      "group": "Dips",
+      "source": "",
+      "note": "Ask the stall for today’s price.",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 23,
+      "name": "AK’s Special Sauce",
+      "price": 0,
+      "desc": "The stall’s house dip.",
+      "group": "Dips",
+      "source": "",
+      "note": "Ask the stall for today’s price.",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    },
+    {
+      "id": 24,
+      "name": "Cold Drink · Small",
+      "price": 59,
+      "desc": "Confirm size and flavour with the stall.",
+      "group": "Drinks",
+      "source": "",
+      "note": "Estimated price from the sample menu board.",
+      "image": "/real/24.webp",
+      "featured": false,
+      "unavailable": false,
+      "custom": false
+    }
+  ],
+  "reels": [
+    {
+      "id": "",
+      "title": "At the stove",
+      "thumb": "/real/stall-clean.jpg"
+    },
+    {
+      "id": "",
+      "title": "Macaroni & fries",
+      "thumb": "/real/meal.webp"
+    },
+    {
+      "id": "",
+      "title": "Evening rush",
+      "thumb": "/real/evening-clean.jpg"
+    },
+    {
+      "id": "",
+      "title": "Fried dumplings",
+      "thumb": "/real/5.webp"
+    },
+    {
+      "id": "",
+      "title": "The printed menu",
+      "thumb": "/real/board.webp"
+    },
+    {
+      "id": "",
+      "title": "Special combo",
+      "thumb": "/real/offer-clean.jpg"
+    }
+  ],
+  "posters": [
+    {
+      "dishId": 0,
+      "title": "Tikka Macaroni",
+      "image": "/real/0.webp",
+      "url": ""
+    },
+    {
+      "dishId": 2,
+      "title": "Malai Botti Macaroni",
+      "image": "/real/2.webp",
+      "url": ""
+    },
+    {
+      "dishId": 3,
+      "title": "Fajita Macaroni",
+      "image": "/real/3.webp",
+      "url": ""
+    },
+    {
+      "dishId": 4,
+      "title": "Chicken Chow Mein",
+      "image": "/real/4.webp",
+      "url": ""
+    }
+  ],
+  "shorts": [
+    {
+      "id": "",
+      "title": "Serving pasta",
+      "thumb": "/real/0.webp"
+    },
+    {
+      "id": "",
+      "title": "At the stove",
+      "thumb": "/real/stall-clean.jpg"
+    },
+    {
+      "id": "",
+      "title": "Night at the stall",
+      "thumb": "/real/evening-clean.jpg"
+    },
+    {
+      "id": "",
+      "title": "In the pan",
+      "thumb": "/real/3.webp"
+    },
+    {
+      "id": "",
+      "title": "Fresh momos",
+      "thumb": "/real/5.webp"
+    },
+    {
+      "id": "",
+      "title": "Dinner shift",
+      "thumb": "/real/meal.webp"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "",
+      "title": "Chicken Macaroni",
+      "duration": "18:35",
+      "thumb": "/real/0.webp",
+      "featured": true
+    },
+    {
+      "id": "",
+      "title": "Malai Botti Bowl",
+      "duration": "9:24",
+      "thumb": "/real/2.webp",
+      "featured": false
+    },
+    {
+      "id": "",
+      "title": "Fajita Macaroni",
+      "duration": "5:36",
+      "thumb": "/real/3.webp",
+      "featured": false
+    },
+    {
+      "id": "",
+      "title": "Chicken Chow Mein",
+      "duration": "14:17",
+      "thumb": "/real/4.webp",
+      "featured": false
+    },
+    {
+      "id": "",
+      "title": "Crispy Fried Momos",
+      "duration": "13:33",
+      "thumb": "/real/5.webp",
+      "featured": false
+    },
+    {
+      "id": "",
+      "title": "White Sauce Pasta",
+      "duration": "8:20",
+      "thumb": "/real/7.webp",
+      "featured": false
+    },
+    {
+      "id": "",
+      "title": "Mixed Dumpling Platter",
+      "duration": "10:25",
+      "thumb": "/real/11.webp",
+      "featured": false
+    }
+  ],
+  "settings": {
+    "brandName": "AK’s Kitchen Jaipur",
+    "shortName": "AK’s",
+    "subName": "KITCHEN",
+    "heroTop": "Pasta",
+    "heroHighlight": "Momos",
+    "heroDescription": "Visit the yellow cart in Jaipur for freshly made tikka macaroni, creamy pastas and crispy chicken momos.",
+    "addressLine1": "Main Boulevard, Food Street",
+    "addressLine2": "Gate A, Jaipur",
+    "shortLocation": "Food Street · Jaipur",
+    "cityLabel": "Jaipur · Yellow Cart",
+    "daysOpen": "Thu – Tue",
+    "hoursOpen": "Until 11 pm",
+    "closedDay": "Wednesday",
+    "hoursNote": "Confirm today’s opening time on WhatsApp before heading out.",
+    "phoneDisplay": "0000 0000000",
+    "phoneHref": "+000000000000",
+    "whatsappNumber": "000000000000",
+    "mapsUrl": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "socialHandle": "@yourkitchen",
+    "cartPhoto": "/real/cart-clean.jpg",
+    "boardPhoto": "/real/board.webp",
+    "printedMenuPhoto": "/real/board.webp",
+    "statusBanner": "",
+    "storeStatus": "open",
+    "heroIds": [
+      3,
+      5,
+      0,
+      4
+    ],
+    "stallPickIds": [
+      0,
+      5,
+      3,
+      4
+    ]
+  },
+  "orders": [
+    {
+      "id": "ord-seed-1",
+      "ref": "AK-DEMO0001",
+      "customerName": "Demo Customer 1",
+      "phone": "0000 0000001",
+      "mode": "pickup",
+      "neighbourhood": "",
+      "preferredTime": "8–9 pm",
+      "notes": "Less chilli on momos please, extra garlic dip",
+      "whatsappUpdates": true,
+      "items": [
+        {
+          "id": 0,
+          "name": "Tikka Macaroni",
+          "qty": 2,
+          "price": 399
+        },
+        {
+          "id": 5,
+          "name": "Chicken Fried Momos",
+          "qty": 1,
+          "price": 549
+        }
+      ],
+      "estimatedTotal": 1347,
+      "hasUnpriced": false,
+      "status": "preparing",
+      "createdAt": "2026-12-31T18:29:59.284Z",
+      "updatedAt": "2026-12-31T18:39:59.284Z"
+    },
+    {
+      "id": "ord-seed-2",
+      "ref": "AK-DEMO0002",
+      "customerName": "Demo Customer 2",
+      "phone": "0000 0000002",
+      "mode": "delivery",
+      "neighbourhood": "Zone A",
+      "preferredTime": "9–10 pm",
+      "notes": "Call on arrival",
+      "whatsappUpdates": true,
+      "items": [
+        {
+          "id": 3,
+          "name": "Fajita Macaroni",
+          "qty": 1,
+          "price": 449
+        },
+        {
+          "id": 4,
+          "name": "Chicken Chow Mein",
+          "qty": 1,
+          "price": 749
+        },
+        {
+          "id": 12,
+          "name": "Cold Drink · 500 ml",
+          "qty": 2,
+          "price": 69
+        }
+      ],
+      "estimatedTotal": 1336,
+      "hasUnpriced": false,
+      "status": "pending",
+      "createdAt": "2026-12-31T18:40:59.284Z",
+      "updatedAt": "2026-12-31T18:40:59.284Z"
+    },
+    {
+      "id": "ord-seed-3",
+      "ref": "AK-DEMO0003",
+      "customerName": "Demo Customer 3",
+      "phone": "0000 0000003",
+      "mode": "pickup",
+      "neighbourhood": "",
+      "preferredTime": "7–8 pm",
+      "notes": "Extra napkins",
+      "whatsappUpdates": false,
+      "items": [
+        {
+          "id": 2,
+          "name": "Malai Botti Macaroni",
+          "qty": 1,
+          "price": 549
+        },
+        {
+          "id": 10,
+          "name": "Chicken Lasagna",
+          "qty": 1,
+          "price": 999
+        }
+      ],
+      "estimatedTotal": 1548,
+      "hasUnpriced": false,
+      "status": "ready",
+      "createdAt": "2026-12-31T18:05:59.284Z",
+      "updatedAt": "2026-12-31T18:43:59.284Z"
+    },
+    {
+      "id": "ord-seed-4",
+      "ref": "AK-DEMO0004",
+      "customerName": "Demo Customer 4",
+      "phone": "0000 0000004",
+      "mode": "pickup",
+      "neighbourhood": "",
+      "preferredTime": "6–7 pm",
+      "notes": "",
+      "whatsappUpdates": true,
+      "items": [
+        {
+          "id": 5,
+          "name": "Chicken Fried Momos",
+          "qty": 2,
+          "price": 549
+        },
+        {
+          "id": 1,
+          "name": "Achari Macaroni",
+          "qty": 1,
+          "price": 349
+        }
+      ],
+      "estimatedTotal": 1447,
+      "hasUnpriced": false,
+      "status": "completed",
+      "createdAt": "2026-12-31T16:32:59.284Z",
+      "updatedAt": "2026-12-31T17:15:59.284Z"
+    },
+    {
+      "id": "ord-seed-5",
+      "ref": "AK-DEMO0005",
+      "customerName": "Demo Customer 5",
+      "phone": "0000 0000005",
+      "mode": "delivery",
+      "neighbourhood": "Zone B",
+      "preferredTime": "Next available",
+      "notes": "Please confirm fries price too",
+      "whatsappUpdates": true,
+      "items": [
+        {
+          "id": 7,
+          "name": "White Sauce Macaroni",
+          "qty": 1,
+          "price": 449
+        },
+        {
+          "id": 19,
+          "name": "AK’s Special Fries",
+          "qty": 1,
+          "price": 0
+        }
+      ],
+      "estimatedTotal": 449,
+      "hasUnpriced": true,
+      "status": "confirmed",
+      "createdAt": "2026-12-31T18:18:59.284Z",
+      "updatedAt": "2026-12-31T18:32:59.284Z"
+    }
+  ],
+  "updatedAt": "2026-12-31T18:47:59.286Z"
+}
