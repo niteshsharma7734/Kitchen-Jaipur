@@ -1,5 +1,5 @@
 {
-  "version": "v1-1798742879224",
+  "version": "v1798795329555",
   "admin": {
     "username": "admin",
     "passwordHash": "1f95f5efb80a894d04f481710dfc3522:7ad1329cf1922c79526e11c9e262afeea6291e4becef3361ed3bb943915307e8e7e7021421a874006e85538e9868400208f9252433ebf04b49d945031901f0d3",
@@ -484,7 +484,7 @@
     "hoursNote": "Confirm today’s opening time on WhatsApp before heading out.",
     "phoneDisplay": "0000 0000000",
     "phoneHref": "+000000000000",
-    "whatsappNumber": "000000000000",
+    "whatsappNumber": "6367502908",
     "mapsUrl": "",
     "instagram": "",
     "facebook": "",
@@ -495,7 +495,7 @@
     "boardPhoto": "/real/board.webp",
     "printedMenuPhoto": "/real/board.webp",
     "statusBanner": "",
-    "storeStatus": "open",
+    "storeStatus": "closed",
     "heroIds": [
       3,
       5,
@@ -510,6 +510,48 @@
     ]
   },
   "orders": [
+    {
+      "id": "ord-a09c9e6a",
+      "ref": "AK-DE307AF6",
+      "customerName": "q",
+      "phone": "ww",
+      "mode": "delivery",
+      "neighbourhood": "ww",
+      "preferredTime": "6–7 pm",
+      "notes": "qweqwe",
+      "whatsappUpdates": true,
+      "items": [
+        {
+          "id": 0,
+          "name": "Tikka Macaroni",
+          "qty": 1,
+          "price": 399
+        },
+        {
+          "id": 2,
+          "name": "Malai Botti Macaroni",
+          "qty": 1,
+          "price": 549
+        },
+        {
+          "id": 16,
+          "name": "Plain Fries",
+          "qty": 1,
+          "price": 0
+        },
+        {
+          "id": 17,
+          "name": "Mayo Fries",
+          "qty": 1,
+          "price": 0
+        }
+      ],
+      "estimatedTotal": 948,
+      "hasUnpriced": true,
+      "status": "pending",
+      "createdAt": "2027-01-01T09:22:23.151Z",
+      "updatedAt": "2027-01-01T09:22:23.151Z"
+    },
     {
       "id": "ord-seed-1",
       "ref": "AK-DEMO0001",
@@ -572,9 +614,9 @@
       ],
       "estimatedTotal": 1336,
       "hasUnpriced": false,
-      "status": "pending",
+      "status": "confirmed",
       "createdAt": "2026-12-31T18:40:59.284Z",
-      "updatedAt": "2026-12-31T18:40:59.284Z"
+      "updatedAt": "2027-01-01T09:20:47.408Z"
     },
     {
       "id": "ord-seed-3",
@@ -667,5 +709,5 @@
       "updatedAt": "2026-12-31T18:32:59.284Z"
     }
   ],
-  "updatedAt": "2026-12-31T18:47:59.286Z"
+  "updatedAt": "2027-01-01T09:22:23.151Z"
 }
